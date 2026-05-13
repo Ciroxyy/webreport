@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Report Siswa | Cicero Haryono</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="hero-badge">Website Report Siswa - TIK</p>
+            <h1>Halo, saya <span>Cicero</span>!</h1>
+            <p class="hero-text" id="typingText">
+                Siswa XIA1 yang tertarik pada teknologi, pemrograman web, fotografi, dan musik.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#biodata" class="btn btn-primary">Lihat Biodata</a>
+                <a href="#project" class="btn btn-secondary">Lihat Project</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <h3>5</h3>
+                    <p>Materi Dipelajari</p>
+                </div>
+                <div class="stat-card">
+                    <h3>3</h3>
+                    <p>Project Website</p>
+                </div>
+                <div class="stat-card">
+                    <h3>100%</h3>
+                    <p>Semangat Belajar</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-links">
+            <a href="#biodata" class="nav-link">Biodata</a>
+            <a href="#deskripsi" class="nav-link">Deskripsi</a>
+            <a href="#nilai" class="nav-link">Nilai</a>
+            <a href="#project" class="nav-link">Project</a>
+        </div>
+        <button id="themeToggle" class="theme-toggle" aria-label="Ganti tema">☾</button>
+    </nav>
+
+    <main>
+        <section id="biodata" class="container reveal">
+            <div class="section-header">
+                <h2>Biodata Siswa</h2>
+                <p>Informasi singkat tentang identitas dan minat saya.</p>
+            </div>
+
+            <div class="biodata-box">
+                <img src="muka.jpg" alt="Foto Cicero">
+                <div class="biodata-text">
+                    <p><strong>Nama:</strong> Gregorius Benaya Archelaus Cicero Haryono</p>
+                    <p><strong>Kelas:</strong> XIA1</p>
+                    <p><strong>Sekolah:</strong> SMA Kolese Kanisius Jakarta</p>
+                    <p><strong>Hobi:</strong> Fotografi dan Musik</p>
+                    <p><strong>Cita-cita:</strong> Engineer</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="deskripsi" class="container reveal">
+            <div class="section-header">
+                <h2>Deskripsi Singkat</h2>
+                <p>Perkenalan singkat tentang minat dan tujuan belajar.</p>
+            </div>
+
+            <p class="description">
+                Halo, saya Cicero. Saya adalah siswa yang memiliki minat besar pada teknologi informasi,
+                khususnya pemrograman web. Selama belajar TIK, saya mulai memahami dasar-dasar HTML, CSS,
+                dan JavaScript, serta bagaimana ketiganya bekerja sama untuk membangun website yang menarik
+                dan interaktif. Saya tertarik mempelajari web karena ingin membuat karya digital yang berguna,
+                melatih logika berpikir, dan membuka peluang untuk berkembang di bidang teknologi pada masa depan.
+            </p>
+        </section>
+
+        <section id="nilai" class="container reveal">
+            <div class="section-header">
+                <h2>Tabel Nilai Semester</h2>
+                <p>Rekap hasil belajar pada beberapa materi dasar web.</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Materi</th>
+                            <th>Nilai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>HTML Dasar</td><td>92</td></tr>
+                        <tr><td>2</td><td>CSS Dasar</td><td>93</td></tr>
+                        <tr><td>3</td><td>JavaScript Dasar</td><td>91</td></tr>
+                        <tr><td>4</td><td>Form HTML</td><td>90</td></tr>
+                        <tr><td>5</td><td>Responsive Web</td><td>94</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="project" class="container reveal">
+            <div class="section-header">
+                <h2>Project Website</h2>
+                <p>Kumpulan project yang saya buat selama belajar.</p>
+            </div>
+
+            <div class="card-container">
+                <article class="card">
+                    <div class="card-icon">👤</div>
+                    <h3>Biodata Siswa XIA1</h3>
+                    <p>Website biodata pribadi modern dengan layout yang rapi dan responsif.</p>
+                    <a href="project1.html">Lihat Detail</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🎮</div>
+                    <h3>Roguelike Dungeons</h3>
+                    <p>Game web interaktif dengan sistem eksplorasi dan tampilan yang menarik.</p>
+                    <a href="project2.html">Mainkan Game</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🛒</div>
+                    <h3>Cosmos Rice Cooker</h3>
+                    <p>Website katalog produk sederhana dengan tampilan e-commerce modern.</p>
+                    <a href="project3.html">Lihat Katalog</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+    <footer>
+        <p>Website Report Siswa | Gregorius Benaya Archelaus Cicero Haryono</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
